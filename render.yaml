@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: studio-ghibli-movie-api
+    env: node
+    branch: main
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true
